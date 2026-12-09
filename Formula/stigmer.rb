@@ -3,8 +3,8 @@ require "language/node"
 class Stigmer < Formula
   desc "Open-source backend for the agents in your product"
   homepage "https://stigmer.ai"
-  url "https://registry.npmjs.org/@stigmer/cli/-/cli-0.4.2.tgz"
-  sha256 "3107154a45d7cd1de0511b2ca0ba1a73c8f8923ddb554ac3078ecad36b534812"
+  url "https://registry.npmjs.org/@stigmer/cli/-/cli-0.4.4.tgz"
+  sha256 "5261d9fc768111b29f59dd6ce30c62142c73d8e7c6776462db4f3d37b141fbea"
   license "Apache-2.0"
 
   depends_on "node"
